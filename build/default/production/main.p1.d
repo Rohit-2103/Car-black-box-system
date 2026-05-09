@@ -1,0 +1,19 @@
+build/default/production/main.p1:  \
+main.c  \
+adc.h  \
+clcd.h  \
+digital_keypad.h  \
+ds1307.h  \
+i2c.h  \
+dashboard.h  \
+eeprom.h  \
+login_screen.h  \
+timer.h  \
+lock_screen.h  \
+menu_screen.h  \
+view_logs.h  \
+clear_logs.h  \
+set_time.h  \
+password_change.h  \
+download_logs.h  \
+uart.h 
